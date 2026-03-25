@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Tariq Aziz | Associate Professor UAF</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-green: #2d5a27;
+            --light-green: #e8f5e9;
+            --accent-green: #4caf50;
+            --text-dark: #333;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Roboto', sans-serif; line-height: 1.6; color: var(--text-dark); background-color: #f9f9f9; }
+        html { scroll-behavior: smooth; }
+
+        /* Navigation */
+        nav {
+            background: var(--white);
+            padding: 0.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .logo-container { display: flex; gap: 20px; align-items: center; }
+        .logo-container img { height: 50px; width: auto; object-fit: contain; }
+        nav ul { display: flex; list-style: none; gap: 20px; }
+        nav ul li a { text-decoration: none; color: var(--primary-green); font-weight: bold; transition: 0.3s; }
+        nav ul li a:hover { color: var(--accent-green); }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 70px;
+            height: 65vh;
+            /* Matches your renamed cover photo */
+            background: linear-gradient(rgba(45, 90, 39, 0.75), rgba(45, 90, 39, 0.75)), url('dr-aziz-cover.jpg') center/cover no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--white);
+            text-align: center;
+            padding: 0 20px;
+        }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 2px; }
+        .hero p { font-size: 1.4rem; max-width: 800px; font-weight: 300; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 10px; }
+
+        /* Sections */
+        section { padding: 80px 10%; }
+        .section-title { text-align: center; font-size: 2.5rem; color: var(--primary-green); margin-bottom: 40px; }
+        .section-title::after { content: ''; display: block; width: 80px; height: 4px; background: var(--accent-green); margin: 15px auto; }
+
+        .card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-left: 10px solid var(--primary-green);
+        }
+
+        /* Tables */
+        .table-container { overflow-x: auto; margin: 20px 0; }
+        table { width: 100%; border-collapse: collapse; background: var(--white); border-radius: 10px; overflow: hidden; }
+        th, td { padding: 18px; text-align: left; border-bottom: 1px solid #eee; }
+        th { background: var(--primary-green); color: var(--white); text-transform: uppercase; letter-spacing: 1px; font-size: 0.9rem; }
+        tr:hover { background: var(--light-green); }
+
+        /* Publication List */
+        .pub-list { list-style: none; }
+        .pub-list li { margin-bottom: 15px; padding-left: 30px; position: relative; }
+        .pub-list li::before { content: '\f02d'; font-family: 'Font Awesome 5 Free'; font-weight: 900; position: absolute; left: 0; color: var(--accent-green); }
+
+        .link-item { color: var(--accent-green); text-decoration: none; font-weight: 500; }
+        .link-item:hover { text-decoration: underline; }
+
+        footer { background: var(--primary-green); color: var(--white); text-align: center; padding: 40px; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            nav ul { display: none; }
+            section { padding: 60px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo-container">
+            <img src="uaf-logo.png" alt="University of Agriculture Faisalabad Logo">
+            <img src="ini-logo.png" alt="International Nitrogen Initiative Logo">
+        </div>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#academic">Academic</a></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#students">Students</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Dr. Tariq Aziz</h1>
+        <p>Associate Professor (Soil Science) & Regional Director (South Asia) INI</p>
+    </header>
+
+    <section id="about">
+        <h2 class="section-title">Professional Summary</h2>
+        <div class="card">
+            <p>Dr. Tariq Aziz is a distinguished academic serving as the <strong>Regional Director for South Asia</strong> at the International Nitrogen Initiative (INI). He holds the position of Associate Professor of Soil Science at the <strong>University of Agriculture, Faisalabad (UAF)</strong>, Pakistan.</p>
+            <p style="margin-top: 15px;">He is the lead partner from Pakistan in the "South Asia Nitrogen Hub" and contributes significantly to global nitrogen management systems. With over 120 research articles and leadership in development projects worth Rs. 1300 million, his work focuses on improving fertilizer efficiency and nutrient recycling.</p>
+        </div>
+    </section>
+
+    <section id="academic" style="background: #f0f4f0;">
+        <h2 class="section-title">Academic Background</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr><th>Degree</th><th>Subject</th><th>Institution</th><th>Year</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>B.Sc. (Hons.)</td><td>Agriculture</td><td>UAF, Faisalabad</td><td>1995-99</td></tr>
+                    <tr><td>M.Sc. (Hons.)</td><td>Soil Science</td><td>UAF, Faisalabad</td><td>1999-01</td></tr>
+                    <tr><td>Ph.D.</td><td>Soil Science</td><td>UAF, Faisalabad</td><td>2002-06</td></tr>
+                    <tr><td>Post Doc.</td><td>Plant Physiology</td><td>University of Western Australia</td><td>2010-11</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="publications">
+        <h2 class="section-title">Key Publications</h2>
+        <div class="card">
+            <ul class="pub-list">
+                <li><strong>Pakistan Nitrogen Policy Report (2024)</strong> - Zenodo. <a href="https://doi.org/10.5281/zenodo.13831114" target="_blank" class="link-item">DOI Link</a></li>
+                <li><strong>Nitrogen Assessment: Pakistan as a case study (2021)</strong> - Published by Elsevier Press.</li>
+                <li><strong>Global Nitrous Oxide Assessment (2024)</strong> - UNEP/FAO Publication. <a href="https://doi.org/10.59117/20.500.11822/46562" target="_blank" class="link-item">Link</a></li>
+                <li><strong>Managing Fertilizer Rates and Tillage Depth (2025)</strong> - Journal of Soil Science and Plant Nutrition.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="students" style="background: #f0f4f0;">
+        <h2 class="section-title">Research Supervision</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr><th>Student Category</th><th>Number Supervised</th><th>Discipline</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Ph.D. Students</td><td>5</td><td>Soil Science</td></tr>
+                    <tr><td>M.Sc. (Hons) Students</td><td>48</td><td>Soil Science</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Contact & Profiles</h2>
+        <div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 30px; text-align: center;">
+            <div class="contact-card">
+                <i class="fas fa-envelope" style="font-size: 2.5rem; color: var(--primary-green); margin-bottom: 10px;"></i>
+                <p><a href="mailto:draziz@uaf.edu.pk" class="link-item">draziz@uaf.edu.pk</a></p>
+            </div>
+            <div class="contact-card">
+                <i class="fas fa-id-card" style="font-size: 2.5rem; color: #0077b5; margin-bottom: 10px;"></i>
+                <p><a
